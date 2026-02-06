@@ -1,0 +1,14 @@
+C:\la fruta y postre\bin\Debug\net8.0\la fruta y postre.exe
+C:\la fruta y postre\bin\Debug\net8.0\la fruta y postre.deps.json
+C:\la fruta y postre\bin\Debug\net8.0\la fruta y postre.runtimeconfig.json
+C:\la fruta y postre\bin\Debug\net8.0\la fruta y postre.dll
+C:\la fruta y postre\bin\Debug\net8.0\la fruta y postre.pdb
+C:\la fruta y postre\obj\Debug\net8.0\la fruta y postre.GeneratedMSBuildEditorConfig.editorconfig
+C:\la fruta y postre\obj\Debug\net8.0\la fruta y postre.AssemblyInfoInputs.cache
+C:\la fruta y postre\obj\Debug\net8.0\la fruta y postre.AssemblyInfo.cs
+C:\la fruta y postre\obj\Debug\net8.0\la fruta y postre.csproj.CoreCompileInputs.cache
+C:\la fruta y postre\obj\Debug\net8.0\la fruta y postre.dll
+C:\la fruta y postre\obj\Debug\net8.0\refint\la fruta y postre.dll
+C:\la fruta y postre\obj\Debug\net8.0\la fruta y postre.pdb
+C:\la fruta y postre\obj\Debug\net8.0\la fruta y postre.genruntimeconfig.cache
+C:\la fruta y postre\obj\Debug\net8.0\ref\la fruta y postre.dll
